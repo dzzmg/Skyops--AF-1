@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1030" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5b6b82"/></marker>
+<marker id="arrA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c98a07"/></marker></defs>
+<rect width="1200" height="1030" fill="#ffffff"/>
+<text x="40" y="40" font-size="20" font-weight="700" fill="#14213a" text-anchor="start">SkyOps · frontend architecture</text>
+<text x="40" y="62" font-size="13" font-weight="400" fill="#4d5e78" text-anchor="start">Feature-based modules in four layers. Dependencies point downward only; features talk to each other through the store, never by importing internals.</text>
+<rect x="40" y="84" width="1120" height="112" rx="8" fill="#f4f6fa" stroke="#8a9ab0" stroke-width="1.25"/>
+<text x="56" y="108" font-size="12" font-weight="700" fill="#4d5e78" text-anchor="start">APP LAYER · composition root  (src/app)</text>
+<rect x="56.0" y="122" width="172" height="58" rx="8" fill="#ffffff" stroke="#b5c1d1" stroke-width="1.25"/>
+<text x="68.0" y="144" font-size="13.5" font-weight="700" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">App.tsx</text>
+<text x="68.0" y="164" font-size="11.5" font-weight="400" fill="#4d5e78" text-anchor="start">Redux + Settings providers</text>
+<rect x="239.2" y="122" width="172" height="58" rx="8" fill="#ffffff" stroke="#b5c1d1" stroke-width="1.25"/>
+<text x="251.2" y="144" font-size="13.5" font-weight="700" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">router.tsx</text>
+<text x="251.2" y="164" font-size="11.5" font-weight="400" fill="#4d5e78" text-anchor="start">URL → page containers</text>
+<rect x="422.4" y="122" width="172" height="58" rx="8" fill="#ffffff" stroke="#b5c1d1" stroke-width="1.25"/>
+<text x="434.4" y="144" font-size="13.5" font-weight="700" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">store.ts</text>
+<text x="434.4" y="164" font-size="11.5" font-weight="400" fill="#4d5e78" text-anchor="start">combines feature reducers</text>
+<rect x="605.5999999999999" y="122" width="172" height="58" rx="8" fill="#fff8e8" stroke="#c98a07" stroke-width="2"/>
+<text x="617.5999999999999" y="144" font-size="13.5" font-weight="700" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">listeners.ts</text>
+<text x="617.5999999999999" y="164" font-size="11.5" font-weight="400" fill="#4d5e78" text-anchor="start">cross-feature event rules</text>
+<rect x="788.8" y="122" width="172" height="58" rx="8" fill="#ffffff" stroke="#b5c1d1" stroke-width="1.25"/>
+<text x="800.8" y="144" font-size="13.5" font-weight="700" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">LiveDataSync</text>
+<text x="800.8" y="164" font-size="11.5" font-weight="400" fill="#4d5e78" text-anchor="start">polls flights 5 s, fleet 15 s</text>
+<rect x="972.0" y="122" width="172" height="58" rx="8" fill="#ffffff" stroke="#b5c1d1" stroke-width="1.25"/>
+<text x="984.0" y="144" font-size="13.5" font-weight="700" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">AppLayout</text>
+<text x="984.0" y="164" font-size="11.5" font-weight="400" fill="#4d5e78" text-anchor="start">shell: nav, clock, bell, user</text>
+<path d="M600 196 V224" stroke="#5b6b82" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="612" y="216" font-size="11.5" font-weight="400" fill="#4d5e78" text-anchor="start">composes features through their public index.ts</text>
+<rect x="40" y="232" width="1120" height="300" rx="8" fill="#f4f6fa" stroke="#8a9ab0" stroke-width="1.25"/>
+<text x="56" y="256" font-size="12" font-weight="700" fill="#4d5e78" text-anchor="start">FEATURE MODULES  (src/features/*)  ·  each folder = one independent module with one public API file</text>
+<rect x="56.0" y="272" width="148" height="196" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.5"/>
+<rect x="56.0" y="272" width="148" height="50" rx="8" fill="#eaf2fd"/>
+<rect x="56.0" y="314" width="148" height="8" fill="#eaf2fd"/>
+<text x="68.0" y="293" font-size="14" font-weight="700" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">auth</text>
+<text x="68.0" y="311" font-size="11" font-weight="400" fill="#4d5e78" text-anchor="start">Login, session, profile</text>
+<text x="68.0" y="344" font-size="11.5" font-weight="400" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">containers/</text>
+<text x="68.0" y="363" font-size="11.5" font-weight="400" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">components/</text>
+<text x="68.0" y="382" font-size="11.5" font-weight="400" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">hooks/useAuth</text>
+<text x="68.0" y="401" font-size="11.5" font-weight="400" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">model/authSlice</text>
+<text x="68.0" y="420" font-size="11.5" font-weight="400" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">api/authApi</text>
+<rect x="68.0" y="438" width="124" height="20" rx="10" fill="#eaf2fd" stroke="#257de0" stroke-width="1"/>
+<text x="130.0" y="452" font-size="11" font-weight="600" fill="#257de0" text-anchor="middle">Redux Toolkit slice</text>
+<rect x="212.66666666666666" y="272" width="148" height="196" rx="8" fill="#ffffff" stroke="#c98a07" stroke-width="1.5"/>
+<rect x="212.66666666666666" y="272" width="148" height="50" rx="8" fill="#fff8e8"/>
+<rect x="212.66666666666666" y="314" width="148" height="8" fill="#fff8e8"/>
+<text x="224.66666666666666" y="293" font-size="14" font-weight="700" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">settings</text>
+<text x="224.66666666666666" y="311" font-size="11" font-weight="400" fill="#4d5e78" text-anchor="start">Theme, units, UTC/local</text>
+<text x="224.66666666666666" y="344" font-size="11.5" font-weight="400" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">containers/</text>
+<text x="224.66666666666666" y="363" font-size="11.5" font-weight="400" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">components/</text>
+<text x="224.66666666666666" y="382" font-size="11.5" font-weight="400" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">context/Provider</text>
+<text x="224.66666666666666" y="401" font-size="11.5" font-weight="400" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">context/useSettings</text>
+<text x="224.66666666666666" y="420" font-size="11.5" font-weight="400" fill="#7a8aa2" text-anchor="start">(no API)</text>
+<rect x="224.66666666666666" y="438" width="124" height="20" rx="10" fill="#fff8e8" stroke="#c98a07" stroke-width="1"/>
+<text x="286.66666666666663" y="452" font-size="11" font-weight="600" fill="#c98a07" text-anchor="middle">React Context</text>
+<rect x="369.3333333333333" y="272" width="148" height="196" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.5"/>
+<rect x="369.3333333333333" y="272" width="148" height="50" rx="8" fill="#eaf2fd"/>
+<rect x="369.3333333333333" y="314" width="148" height="8" fill="#eaf2fd"/>
+<text x="381.3333333333333" y="293" font-size="14" font-weight="700" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">notifications</text>
+<text x="381.3333333333333" y="311" font-size="11" font-weight="400" fill="#4d5e78" text-anchor="start">Ops alerts, bell, list</text>
+<text x="381.3333333333333" y="344" font-size="11.5" font-weight="400" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">containers/</text>
+<text x="381.3333333333333" y="363" font-size="11.5" font-weight="400" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">components/Bell</text>
+<text x="381.3333333333333" y="382" font-size="11.5" font-weight="400" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">model/slice</text>
+<text x="381.3333333333333" y="401" font-size="11.5" font-weight="400" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">model/selectors</text>
+<text x="381.3333333333333" y="420" font-size="11.5" font-weight="400" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">api/</text>
+<rect x="381.3333333333333" y="438" width="124" height="20" rx="10" fill="#eaf2fd" stroke="#257de0" stroke-width="1"/>
+<text x="443.3333333333333" y="452" font-size="11" font-weight="600" fill="#257de0" text-anchor="middle">Redux Toolkit slice</text>
+<rect x="526.0" y="272" width="148" height="196" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.5"/>
+<rect x="526.0" y="272" width="148" height="50" rx="8" fill="#eaf2fd"/>
+<rect x="526.0" y="314" width="148" height="8" fill="#eaf2fd"/>
+<text x="538.0" y="293" font-size="14" font-weight="700" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">flights</text>
+<text x="538.0" y="311" font-size="11" font-weight="400" fill="#4d5e78" text-anchor="start">Board, delay, cancel</text>
+<text x="538.0" y="344" font-size="11.5" font-weight="400" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">containers/</text>
+<text x="538.0" y="363" font-size="11.5" font-weight="400" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">components/Table</text>
+<text x="538.0" y="382" font-size="11.5" font-weight="400" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">hooks/useFlights</text>
+<text x="538.0" y="401" font-size="11.5" font-weight="400" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">model/flightsSlice</text>
+<text x="538.0" y="420" font-size="11.5" font-weight="400" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">api/flightsApi</text>
+<rect x="538.0" y="438" width="124" height="20" rx="10" fill="#eaf2fd" stroke="#257de0" stroke-width="1"/>
+<text x="600.0" y="452" font-size="11" font-weight="600" fill="#257de0" text-anchor="middle">Redux Toolkit slice</text>
+<rect x="682.6666666666666" y="272" width="148" height="196" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.5"/>
+<rect x="682.6666666666666" y="272" width="148" height="50" rx="8" fill="#eaf2fd"/>
+<rect x="682.6666666666666" y="314" width="148" height="8" fill="#eaf2fd"/>
+<text x="694.6666666666666" y="293" font-size="14" font-weight="700" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">fleet</text>
+<text x="694.6666666666666" y="311" font-size="11" font-weight="400" fill="#4d5e78" text-anchor="start">Aircraft, grounding, WOs</text>
+<text x="694.6666666666666" y="344" font-size="11.5" font-weight="400" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">containers/</text>
+<text x="694.6666666666666" y="363" font-size="11.5" font-weight="400" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">components/</text>
+<text x="694.6666666666666" y="382" font-size="11.5" font-weight="400" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">hooks/useFleet</text>
+<text x="694.6666666666666" y="401" font-size="11.5" font-weight="400" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">model/fleetSlice</text>
+<text x="694.6666666666666" y="420" font-size="11.5" font-weight="400" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">api/fleetApi</text>
+<rect x="694.6666666666666" y="438" width="124" height="20" rx="10" fill="#eaf2fd" stroke="#257de0" stroke-width="1"/>
+<text x="756.6666666666666" y="452" font-size="11" font-weight="600" fill="#257de0" text-anchor="middle">Redux Toolkit slice</text>
+<rect x="839.3333333333333" y="272" width="148" height="196" rx="8" fill="#ffffff" stroke="#128a55" stroke-width="1.5"/>
+<rect x="839.3333333333333" y="272" width="148" height="50" rx="8" fill="#e8f6ef"/>
+<rect x="839.3333333333333" y="314" width="148" height="8" fill="#e8f6ef"/>
+<text x="851.3333333333333" y="293" font-size="14" font-weight="700" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">dashboard</text>
+<text x="851.3333333333333" y="311" font-size="11" font-weight="400" fill="#4d5e78" text-anchor="start">KPIs and charts</text>
+<text x="851.3333333333333" y="344" font-size="11.5" font-weight="400" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">containers/</text>
+<text x="851.3333333333333" y="363" font-size="11.5" font-weight="400" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">components/Charts</text>
+<text x="851.3333333333333" y="382" font-size="11.5" font-weight="400" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">model/selectors</text>
+<text x="851.3333333333333" y="401" font-size="11.5" font-weight="400" fill="#7a8aa2" text-anchor="start">(owns no data)</text>
+<rect x="851.3333333333333" y="438" width="124" height="20" rx="10" fill="#e8f6ef" stroke="#128a55" stroke-width="1"/>
+<text x="913.3333333333333" y="452" font-size="11" font-weight="600" fill="#128a55" text-anchor="middle">derived from store</text>
+<rect x="996.0" y="272" width="148" height="196" rx="8" fill="#ffffff" stroke="#128a55" stroke-width="1.5"/>
+<rect x="996.0" y="272" width="148" height="50" rx="8" fill="#e8f6ef"/>
+<rect x="996.0" y="314" width="148" height="8" fill="#e8f6ef"/>
+<text x="1008.0" y="293" font-size="14" font-weight="700" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">tracking</text>
+<text x="1008.0" y="311" font-size="11" font-weight="400" fill="#4d5e78" text-anchor="start">Live world map</text>
+<text x="1008.0" y="344" font-size="11.5" font-weight="400" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">containers/</text>
+<text x="1008.0" y="363" font-size="11.5" font-weight="400" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">components/Map</text>
+<text x="1008.0" y="382" font-size="11.5" font-weight="400" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">model/projection</text>
+<text x="1008.0" y="401" font-size="11.5" font-weight="400" fill="#7a8aa2" text-anchor="start">(owns no data)</text>
+<rect x="1008.0" y="438" width="124" height="20" rx="10" fill="#e8f6ef" stroke="#128a55" stroke-width="1"/>
+<text x="1070.0" y="452" font-size="11" font-weight="600" fill="#128a55" text-anchor="middle">derived from store</text>
+<text x="56" y="490" font-size="11.5" font-weight="400" fill="#4d5e78" text-anchor="start">Inside every feature:  api/ (data access)  →  model/ (slice + selectors = business logic)  →  hooks/ (facade)  →  containers/ (connect)  →  components/ (pure presenters)</text>
+<text x="1144" y="256" font-size="11" font-weight="400" fill="#14213a" text-anchor="start"></text>
+<path d="M600 532 V566" stroke="#5b6b82" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="612" y="556" font-size="11.5" font-weight="400" fill="#4d5e78" text-anchor="start">use</text>
+<rect x="40" y="568" width="550" height="110" rx="8" fill="#f4f6fa" stroke="#8a9ab0" stroke-width="1.25"/>
+<text x="56" y="592" font-size="12" font-weight="700" fill="#4d5e78" text-anchor="start">SHARED  (src/shared) · no domain knowledge</text>
+<text x="56" y="618" font-size="12.5" font-weight="700" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">components/</text>
+<text x="170" y="618" font-size="12" font-weight="400" fill="#14213a" text-anchor="start">Button, Card, AsyncBoundary, Dialog, Badge…</text>
+<text x="56" y="640" font-size="12.5" font-weight="700" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">hooks/</text>
+<text x="170" y="640" font-size="12" font-weight="400" fill="#14213a" text-anchor="start">usePolling, useDebounce, useLocalStorage</text>
+<text x="56" y="662" font-size="12.5" font-weight="700" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">utils/</text>
+<text x="170" y="662" font-size="12" font-weight="400" fill="#14213a" text-anchor="start">time &amp; unit formatting, great-circle geo</text>
+<rect x="610" y="568" width="550" height="110" rx="8" fill="#f4f6fa" stroke="#8a9ab0" stroke-width="1.25"/>
+<text x="626" y="592" font-size="12" font-weight="700" fill="#4d5e78" text-anchor="start">CORE  (src/core) · single HTTP gateway</text>
+<text x="626" y="618" font-size="12.5" font-weight="700" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">apiClient</text>
+<text x="740" y="618" font-size="12" font-weight="400" fill="#14213a" text-anchor="start">base URL, JSON, Bearer token, errors</text>
+<text x="626" y="640" font-size="12.5" font-weight="700" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">ApiError</text>
+<text x="740" y="640" font-size="12" font-weight="400" fill="#14213a" text-anchor="start">typed status → uniform error messages</text>
+<text x="626" y="662" font-size="12.5" font-weight="700" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">tokenStorage</text>
+<text x="740" y="662" font-size="12" font-weight="400" fill="#14213a" text-anchor="start">session token; 401 → sign-out hook</text>
+<path d="M885 678 V716" stroke="#5b6b82" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="897" y="702" font-size="11.5" font-weight="400" fill="#4d5e78" text-anchor="start">fetch /api/*  (REST, JSON)</text>
+<rect x="40" y="718" width="1120" height="84" rx="8" fill="#ffffff" stroke="#8a9ab0" stroke-width="1.25" stroke-dasharray="6 4"/>
+<text x="56" y="742" font-size="12" font-weight="700" fill="#4d5e78" text-anchor="start">MOCK REST API  (src/mocks) · Mock Service Worker intercepts real HTTP requests in the browser</text>
+<text x="56" y="776" font-size="13" font-weight="700" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">handlers.ts</text>
+<text x="168" y="776" font-size="12" font-weight="400" fill="#14213a" text-anchor="start">endpoints, auth, 401/403/409/503</text>
+<text x="426" y="776" font-size="13" font-weight="700" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">simulation.ts</text>
+<text x="546" y="776" font-size="12" font-weight="400" fill="#14213a" text-anchor="start">statuses, knock-on delays, positions</text>
+<text x="796" y="776" font-size="13" font-weight="700" fill="#14213a" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace">db.ts</text>
+<text x="856" y="776" font-size="12" font-weight="400" fill="#14213a" text-anchor="start">in-memory schedule, ×20 ops clock</text>
+<text x="40" y="830" font-size="12" font-weight="700" fill="#14213a" text-anchor="start">Legend</text>
+<rect x="110" y="818" width="16" height="16" rx="4" fill="#eaf2fd" stroke="#257de0" stroke-width="1.5"/>
+<text x="134" y="831" font-size="12" font-weight="400" fill="#14213a" text-anchor="start">Redux Toolkit slice (shared domain data)</text>
+<rect x="440" y="818" width="16" height="16" rx="4" fill="#fff8e8" stroke="#c98a07" stroke-width="1.5"/>
+<text x="464" y="831" font-size="12" font-weight="400" fill="#14213a" text-anchor="start">React Context (UI preferences)</text>
+<rect x="770" y="818" width="16" height="16" rx="4" fill="#e8f6ef" stroke="#128a55" stroke-width="1.5"/>
+<text x="794" y="831" font-size="12" font-weight="400" fill="#14213a" text-anchor="start">Derived view: reads other features through their public selectors</text>
+
+<text x="40" y="900" font-size="12" font-weight="700" fill="#14213a">Cross-feature event flow (example: grounding an aircraft)</text>
+<g font-size="12">
+<rect x="40" y="914" width="190" height="56" rx="8" fill="#eaf2fd" stroke="#257de0" stroke-width="1.5"/>
+<text x="52" y="936" font-weight="700" fill="#14213a" font-family="JetBrains Mono, Consolas, monospace">fleet</text>
+<text x="52" y="956" fill="#4d5e78">groundAircraft.fulfilled</text>
+<path d="M230 942 H300" stroke="#c98a07" stroke-width="1.5" marker-end="url(#arrA)"/>
+<rect x="302" y="914" width="230" height="56" rx="8" fill="#fff8e8" stroke="#c98a07" stroke-width="2"/>
+<text x="314" y="936" font-weight="700" fill="#14213a" font-family="JetBrains Mono, Consolas, monospace">app/listeners.ts</text>
+<text x="314" y="956" fill="#4d5e78">listener middleware reacts</text>
+<path d="M532 930 H640" stroke="#c98a07" stroke-width="1.5" marker-end="url(#arrA)"/>
+<path d="M532 956 H580 V990 H640" fill="none" stroke="#c98a07" stroke-width="1.5" marker-end="url(#arrA)"/>
+<rect x="642" y="910" width="250" height="38" rx="8" fill="#eaf2fd" stroke="#257de0" stroke-width="1.5"/>
+<text x="654" y="934" fill="#14213a"><tspan font-weight="700" font-family="JetBrains Mono, Consolas, monospace">flights</tspan> fetchFlights() → held flights</text>
+<rect x="642" y="972" width="250" height="36" rx="8" fill="#eaf2fd" stroke="#257de0" stroke-width="1.5"/>
+<text x="654" y="995" fill="#14213a"><tspan font-weight="700" font-family="JetBrains Mono, Consolas, monospace">notifications</tspan> alert added</text>
+<text x="910" y="934" fill="#4d5e78">Dashboard and map update automatically:</text>
+<text x="910" y="952" fill="#4d5e78">they read the same store via selectors.</text>
+<text x="910" y="970" fill="#4d5e78">No module imports another's internals.</text>
+</g>
+</svg>
